@@ -1,3 +1,520 @@
+# CITIZEN PRO – PRIVACY POLICY AND DISCLAIMER
+
+**Last Updated: August 18, 2026**
+
+This Privacy Policy and Disclaimer ("Policy") explains the data processing and privacy practices of **Citizen Pro** ("Application"), a mobile application made available on the Google Play Store and other supported platforms by **Muhammed Ceylan** ("Developer," "we," "us," or "our"). It is intended to inform users about the Application's scope and data practices.
+
+**Citizen Pro** is an independent educational, study, and practice application developed for users preparing for the United States Citizenship (U.S. Citizenship / USCIS Naturalization) test. The Application may provide study questions, topic-based study materials, practice tests, mock exams, progress tracking, statistics, favorites, and review of incorrectly answered questions.
+
+This Policy explains what information the Application does not directly collect, what information may be stored locally on the user's device, what technical information may be processed by third-party services, the purposes for which such information may be used, data retention and deletion methods, information processed through support communications, the Application's relationship with official government institutions, and the fact that the Application does not guarantee examination success or any immigration outcome.
+
+---
+
+# 1. DEVELOPER AND CONTACT INFORMATION
+
+The Developer of the Application is:
+
+**Developer:** Muhammed Ceylan
+**Application:** Citizen Pro
+**Support Email:** [noovalaunch@gmail.com](mailto:noovalaunch@gmail.com)
+
+If you have questions, requests, complaints, or concerns regarding privacy, data processing, technical matters, use of the Application, or this Policy, you may contact us at the email address above.
+
+---
+
+# 2. APPLICATION ARCHITECTURE
+
+Citizen Pro is designed to perform its core educational and testing functions largely on the user's device.
+
+The Application does **not** operate or maintain:
+
+* a centralized user account system;
+* a user profile database;
+* a social network or user-to-user communication system;
+* centralized cloud synchronization for user progress;
+* a centralized backend for hosting user-generated content;
+* a centralized application server storing users' test histories.
+
+The Application's questions and educational materials may be provided through local data sources or a local database stored on the device.
+
+Test results, progress information, favorites, incorrectly answered questions, study streaks, and similar in-app educational information may be stored locally on the user's device depending on the Application's technical implementation.
+
+An internet connection may be required for certain functions, including loading advertisements in the free version and managing Premium products or subscriptions through Google Play.
+
+---
+
+# 3. INFORMATION NOT DIRECTLY COLLECTED BY THE DEVELOPER
+
+Because Citizen Pro does not provide a user account system or a centralized user database operated by the Developer, the following information is **not intended to be directly collected** by the Developer:
+
+* Full name
+* Telephone number
+* Home or business address
+* Username
+* Account password
+* Social media account login information
+* Precise GPS location
+* Contacts or address book information
+* Camera images
+* Photos or videos
+* Microphone recordings
+* Voice command recordings
+* SMS content
+* Call history
+* Health information
+* Biometric information
+* Passport or identity documents
+* Immigration documents
+* Personal files belonging to the user
+
+The Application does not provide a user account creation or username/password login system.
+
+However, this does not prevent third-party service providers from processing certain technical information when providing their own services. Such third-party processing activities are subject to the respective providers' privacy policies and terms of service.
+
+---
+
+# 4. INFORMATION THAT MAY BE STORED LOCALLY ON THE DEVICE
+
+Citizen Pro may store certain information locally on the user's device in order to save educational progress and provide the Application's functionality.
+
+This information may include:
+
+* Number of questions completed
+* Test scores
+* Success rates
+* Test history
+* Test statistics
+* Favorited questions
+* Incorrectly answered questions
+* Daily study streak
+* Achievements or badges earned
+* Application settings
+* Theme preferences
+* Language preferences
+* Reminder and study settings
+* Local status information relating to Premium features
+
+This information is not sent to a centralized user database operated by the Developer or to a dedicated cloud server used by the Developer to store user progress.
+
+Locally stored information is maintained within the application-specific storage area provided by Android and may be deleted, depending on the Application's technical implementation, through in-app reset options, clearing the Application's data, or uninstalling the Application.
+
+---
+
+# 5. SUPPORT EMAIL COMMUNICATIONS
+
+If users contact us through the support address **[noovalaunch@gmail.com](mailto:noovalaunch@gmail.com)**, information voluntarily provided by the user may be processed by us.
+
+This information may include:
+
+* Email address
+* Name included in the user's email signature or message
+* Technical information voluntarily provided by the user
+* Contents of the support message
+* Error or issue descriptions
+* Device information, Android version, or Application version voluntarily provided by the user
+* Other information necessary to resolve the support request
+
+Such information may be used only for the purposes of:
+
+* evaluating support requests;
+* responding to users;
+* investigating technical problems;
+* understanding errors within the Application;
+* resolving issues reported by users.
+
+Information submitted for support is not intended to be used to create advertising profiles, market to users, or sell personal information.
+
+Support correspondence that is no longer needed may be deleted within a reasonable period or retained for as long as required by the relevant service. Technical records maintained by the email service provider may be subject to that provider's own retention policies.
+
+---
+
+# 6. THIRD-PARTY SERVICES AND DATA PROCESSING
+
+Citizen Pro may use third-party services to provide certain Application features.
+
+The primary third-party services may include Google's advertising and in-app purchase infrastructure.
+
+---
+
+## 6.1. GOOGLE ADMOB – ADVERTISING SERVICES
+
+Citizen Pro may use the Google Mobile Ads SDK (AdMob) to display advertisements in the free version of the Application.
+
+AdMob may process certain technical information for purposes including serving advertisements, measuring advertising performance, preventing abuse and fraud, maintaining security, and providing related advertising services.
+
+Depending on the configuration of the SDK and Google's relevant services, this information may include:
+
+* IP address
+* Network information
+* Technical information that may assist in determining approximate location
+* Device model
+* Operating system and version
+* Screen or device characteristics
+* Android Advertising ID / Ad ID
+* Ad impressions
+* Ad interactions
+* Technical information used to help prevent fraud and abuse
+
+The extent to which such information is processed may depend on the configuration of the Google services being used, the user's location, the type of advertisement, and applicable privacy preferences.
+
+For current information regarding Google's data processing practices:
+
+**https://policies.google.com/privacy**
+
+Data processing performed by AdMob is not intended to create a user profile in Citizen Pro's own user database.
+
+### Premium Users
+
+Where the Premium feature is technically configured to stop AdMob ad requests, Premium users will not be shown advertisements and no new advertising request will be sent.
+
+This statement applies only to the extent that the Application's actual technical behavior remains consistent with this description.
+
+---
+
+## 6.2. GOOGLE PLAY BILLING – IN-APP PURCHASES
+
+If Citizen Pro offers paid products such as Premium features, one-time purchases, or subscriptions, purchases may be processed through Google Play Billing.
+
+The payment transaction itself is handled by Google Play.
+
+As the Developer, we do not have direct access to:
+
+* your credit card number;
+* your bank account information;
+* your card security code;
+* your payment password.
+
+The Application may use purchase status and relevant purchase identifiers provided by Google Play Billing to determine whether a purchase has been completed and whether Premium access should be enabled.
+
+Payments, subscriptions, orders, refunds, and purchase history conducted through Google Play are managed by Google Play within its own systems.
+
+Google Privacy Policy:
+
+**https://policies.google.com/privacy**
+
+---
+
+# 7. APPLICATION PERMISSIONS AND TECHNICAL ACCESS
+
+Citizen Pro is designed to use as few device permissions and technical accesses as reasonably necessary for its core functions.
+
+Depending on the Application's current technical configuration, the following accesses may be used:
+
+### INTERNET
+
+Used for loading advertisements, Google Play services, and necessary online operations.
+
+### ACCESS_NETWORK_STATE
+
+Used to check the device's network connection status and manage online/offline behavior.
+
+### AD_ID / Advertising ID
+
+When AdMob advertising services are used, this may allow the relevant advertising SDK to process the advertising identifier.
+
+Google Play Billing transactions are handled through Google Play's own purchasing infrastructure.
+
+Citizen Pro does not intend to use the following sensitive permissions for its core educational functions:
+
+* Camera
+* Microphone
+* Precise GPS location
+* Contacts
+* SMS
+* Call history
+* Photo or media access
+
+If permissions change in a future version of the Application, the relevant disclosures in this Policy will be updated accordingly.
+
+---
+
+# 8. ANALYTICS AND CRASH REPORTING
+
+Citizen Pro's current structure is not intended to use an independent analytics system for centralized analysis of user behavior.
+
+The Application's own infrastructure is not intended to use the following services:
+
+* Google Analytics for Firebase
+* Firebase Analytics
+* Mixpanel
+* Amplitude
+* Firebase Crashlytics
+* Sentry
+
+Accordingly, test history, user clicks, or screen usage behavior are not intended to be sent to a centralized analytics server operated by the Developer.
+
+If analytics or crash-reporting services are added in the future, the relevant data processing activities will be disclosed by updating this Policy.
+
+---
+
+# 9. DATA RETENTION AND DATA DELETION
+
+Because Citizen Pro does not operate a centralized user account or user-progress database, there is no centralized user-progress data associated with a user account that needs to be deleted from a Developer-operated server.
+
+### Application Data Stored on the Device
+
+Users may delete application data stored on their device by:
+
+* using the **"Reset Progress"** function within the Application, if available;
+* clearing the Application's data through Android settings;
+* uninstalling the Application from the device.
+
+### Third-Party Services
+
+Records created by third-party providers such as AdMob and Google Play within their own systems are subject to those providers' own data retention and data management policies.
+
+Purchases made through Google Play are managed by the Google Play system independently of the local application data stored on the user's device.
+
+---
+
+# 10. SHARING OF DATA WITH THIRD PARTIES
+
+The Developer of Citizen Pro does not intend to sell or rent users' personal information.
+
+User information is not intended to be:
+
+* sold as an advertising list;
+* used to create a marketing database for sale;
+* sold as user profiles;
+* marketed to independent data brokers.
+
+However, the following third-party providers may process data to provide their respective services:
+
+### Google AdMob
+
+Providing advertisements, measuring advertising performance, maintaining security, and preventing fraud or abuse.
+
+### Google Play
+
+Providing in-app purchases, subscriptions, and payment-related services.
+
+### Email Service Provider
+
+Delivering and storing support emails sent to the Developer's support address.
+
+Third-party providers' own processing activities are governed by their respective privacy policies and terms of service.
+
+---
+
+# 11. INTERNATIONAL DATA TRANSFERS
+
+Third-party services such as Google AdMob, Google Play, and email service providers may use global technical infrastructure.
+
+As a result, certain technical information or transaction-related information may be processed on servers located outside the user's country when necessary to provide the relevant services.
+
+Because Citizen Pro does not operate a centralized user backend, test progress and application statistics stored on the device are not intended to be transferred to a Developer-operated server outside the user's country.
+
+---
+
+# 12. CHILDREN'S PRIVACY
+
+Citizen Pro is an independent educational application designed for individuals preparing for the United States citizenship test and is not specifically directed toward children under the age of 13.
+
+The Developer does not knowingly intend to collect personal information from children under 13 through a Developer-operated application server or user account system.
+
+However, third-party advertising or platform service providers may have their own policies and legal obligations regarding children.
+
+If a parent or legal guardian believes that a child has directly provided personal information to the Developer, they may contact us at **[noovalaunch@gmail.com](mailto:noovalaunch@gmail.com)**.
+
+---
+
+# 13. GDPR, EEA, UNITED KINGDOM, SWITZERLAND, CCPA, AND KVKK
+
+Citizen Pro does not create a centralized user profile or user account operated by the Developer.
+
+However, third-party service providers may process certain technical information as part of providing their services.
+
+## European Economic Area, United Kingdom, and Switzerland
+
+Google AdMob and related Google services may process advertising and technical information in accordance with applicable privacy laws and Google's consent requirements.
+
+Where required, users should be provided with appropriate consent and privacy options regarding personalized advertising or related data processing.
+
+## California and Other United States Privacy Regulations
+
+Where applicable under U.S. privacy laws, users may have certain rights relating to access, deletion, correction, information about data practices, or restriction of certain types of data processing.
+
+The Developer of Citizen Pro does not intend to sell users' personal information for its own commercial purposes.
+
+However, data processing performed by third-party service providers such as Google within their own systems is subject to the relevant provider's policies and mechanisms.
+
+## Türkiye – KVKK
+
+The Developer of Citizen Pro does not intend to collect names, surnames, telephone numbers, or similar direct identifiers for the purpose of creating a centralized user account or user profile.
+
+However, third-party services such as Google AdMob may process technical information such as IP addresses, advertising identifiers, and device characteristics for the purpose of providing their services.
+
+Users' rights under applicable laws remain unaffected.
+
+---
+
+# 14. SUPPORT REQUESTS AND USER RIGHTS
+
+When a user submits a request relating to privacy, data processing, technical support, or the Application, information voluntarily provided by the user may be processed to respond to and resolve the request.
+
+Such information may be used only to evaluate and address the support request.
+
+Users may contact the Developer regarding data processing practices or support information voluntarily provided by them at:
+
+**[noovalaunch@gmail.com](mailto:noovalaunch@gmail.com)**
+
+Where a user submits a request to exercise a right of access, correction, deletion, objection, restriction, or another applicable privacy right, the request will be evaluated and handled in accordance with the applicable legal framework.
+
+---
+
+# 15. NO AFFILIATION WITH GOVERNMENT AGENCIES
+
+**Citizen Pro is an independent educational and test-preparation application.**
+
+The Application is not an official application of:
+
+* the Government of the United States;
+* the U.S. Department of Homeland Security (DHS);
+* U.S. Citizenship and Immigration Services (USCIS);
+* or any other U.S. government agency.
+
+Citizen Pro is not operated, approved, endorsed, licensed, sponsored, or represented by any of these government institutions.
+
+The use of terms such as **"USCIS," "U.S. Citizenship," "Naturalization,"** or other terminology associated with the official examination does not mean that the Application was developed, approved, endorsed, or supported by any official government agency.
+
+---
+
+# 16. DISCLAIMER REGARDING TEST SUCCESS, CITIZENSHIP, AND IMMIGRATION OUTCOMES
+
+Citizen Pro is an **educational, study, and practice tool**.
+
+The following materials and features available within the Application:
+
+* questions and answers;
+* explanations;
+* study materials;
+* mock examinations;
+* scores;
+* statistics;
+* performance indicators;
+* recommendations;
+
+do not guarantee that the user will pass the actual examination or achieve any official outcome.
+
+Use of Citizen Pro does **not** guarantee:
+
+* passing the actual USCIS citizenship test;
+* successfully completing a USCIS interview;
+* approval of a citizenship application;
+* approval of an immigration application;
+* obtaining U.S. citizenship;
+* obtaining any particular official examination score.
+
+The actual examination or interview content, procedures, official question sets, evaluation methods, and applicable requirements may change over time.
+
+The Application is not a law firm, immigration consultancy, or official government institution and does not provide legal or immigration advice.
+
+Users should consult current information published by the relevant official U.S. government agencies before making decisions concerning citizenship, immigration, or official examination procedures.
+
+---
+
+# 17. EDUCATIONAL CONTENT AND OFFICIAL SOURCES
+
+Citizen Pro may use official and publicly available sources for educational and test-preparation purposes.
+
+Information obtained from official sources is distinct from elements developed by Citizen Pro, including:
+
+* question organization systems;
+* categorization;
+* study algorithms;
+* test flows;
+* mock examination systems;
+* performance and statistics systems;
+* explanations;
+* user interface;
+* graphics;
+* software code;
+* application design.
+
+The Citizen Pro application software, user interface, original design, and original materials created by the Developer are owned by the Developer or consist of content for which the necessary rights to use have been obtained.
+
+Users should verify the current status and accuracy of official information and sources directly with USCIS and other relevant government agencies.
+
+---
+
+# 18. COPYRIGHT AND PUBLIC-DOMAIN CONTENT
+
+Official U.S. government sources used by Citizen Pro for educational purposes may, where applicable, consist of publicly available or public-domain materials.
+
+Use of official sources does not mean that Citizen Pro is operated, endorsed, or supported by the relevant government agency.
+
+Original software, interfaces, application design, data organization, question categorization, test algorithms, statistics systems, graphical elements, and original explanations created by Citizen Pro may be protected by applicable intellectual property rights.
+
+The copyright, usage rights, and public-domain status of materials obtained from official sources are determined according to the source of the specific material and applicable law.
+
+---
+
+# 19. SECURITY
+
+Citizen Pro takes the security of user data seriously.
+
+Test progress and similar information stored locally by the Application are maintained within Android's application isolation and device security mechanisms.
+
+Because the Developer does not operate a centralized user database, risks associated with a centralized user-data breach on a Developer-operated server are reduced.
+
+However, no electronic storage method or internet-based service can provide an absolute guarantee of security.
+
+Users are encouraged to keep their Android operating system up to date, use a secure screen lock, and maintain the overall security of their device.
+
+---
+
+# 20. NO SALE OF PERSONAL INFORMATION
+
+The Developer of Citizen Pro does not intend to sell or rent users' personal information to third parties for commercial purposes.
+
+User information is not intended to be:
+
+* sold as an advertising list;
+* used to create a marketing database for sale;
+* sold as user profiles;
+* marketed to independent data brokers.
+
+However, data processing performed by third-party services such as Google AdMob, Google Play, and email service providers for the purpose of providing their own services is described in the relevant sections of this Policy.
+
+---
+
+# 21. CHANGES TO THIS PRIVACY POLICY
+
+This Policy may be updated from time to time for reasons including:
+
+* adding new Application features;
+* introducing new third-party SDKs or services;
+* changing advertising systems;
+* changing payment systems;
+* adding analytics or crash-reporting services;
+* changes to Google Play policies;
+* changes to applicable laws or regulations.
+
+Where material changes are made, the updated Policy will be published through the privacy-policy link provided on the relevant platform where the Application is distributed and, where appropriate, within the Application itself.
+
+The **"Last Updated"** date at the top of this Policy will be updated accordingly.
+
+---
+
+# 22. CONTACT
+
+For questions or requests relating to Citizen Pro's data practices, privacy, technical matters, support requests, or user rights, you may contact us at:
+
+**Developer:** Muhammed Ceylan
+**Application:** Citizen Pro
+**Support Email:** [noovalaunch@gmail.com](mailto:noovalaunch@gmail.com)
+**Last Updated:** August 18, 2026
+
+---
+
+# IMPORTANT FINAL NOTE
+
+This Policy has been prepared based on the current technical structure of Citizen Pro. If future versions of the Application introduce user accounts, cloud storage, Firebase Analytics, Crashlytics, additional advertising providers, artificial intelligence integrations, user-generated content, new permissions, or any other data-processing mechanism, this Policy should be updated accordingly.
+
+Likewise, the **Data Safety** declarations submitted through Google Play Console must remain consistent with the Application's actual technical behavior and the data-processing practices described in this Policy.
+
+
+
 # CITIZEN PRO – GİZLİLİK POLİTİKASI VE SORUMLULUK REDDİ
 
 **Son Güncelleme Tarihi: 18 Ağustos 2026**
