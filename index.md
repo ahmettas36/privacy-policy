@@ -1,3 +1,629 @@
+# T-DOWNLOADER PRIVACY POLICY
+
+**Last Updated:** August 12, 2026
+
+This Privacy Policy explains how **T-Downloader** (the “Application”), provided by **Muhammed Ceylan** (“Developer,” “we,” “us,” or “our”), handles personal data and user information.
+
+T-Downloader is an independent mobile application that helps users save video, photo, and audio content to their Android devices using content links provided by the user.
+
+This Privacy Policy explains what information the Application may access, what information is not collected by the Developer, what information may be processed by third-party services, how information is stored or deleted, and what rights users may have.
+
+---
+
+# 1. DATA CONTROLLER AND CONTACT INFORMATION
+
+The data controller responsible for the processing activities of the Application is:
+
+**Developer / Company:** Muhammed Ceylan
+**Email:** [noovalaunch@gmail.com](mailto:noovalaunch@gmail.com)
+**Application:** T-Downloader
+
+If you have questions, concerns, requests, or complaints regarding personal data or this Privacy Policy, you may contact us at:
+
+**[noovalaunch@gmail.com](mailto:noovalaunch@gmail.com)**
+
+---
+
+# 2. APPLICATION ARCHITECTURE AND OPERATION
+
+T-Downloader does not operate a centralized user database, user account system, or developer-controlled video storage server.
+
+The basic operation of the Application is as follows:
+
+1. The user enters a video URL into the Application or pastes a URL from the device clipboard.
+2. The URL may be validated on the device.
+3. The Application may process the relevant video ID or URL information locally.
+4. The Application may send requests to third-party services or platform endpoints to resolve or process the requested content.
+5. A resulting media URL may be used to download the content.
+6. Downloaded content may be saved to the user's device using Android MediaStore.
+
+The Developer does not operate a server intended to permanently store downloaded videos or other media.
+
+However, certain user-provided video URLs or video identifiers may be transmitted to third-party services when necessary to perform the requested download operation. Therefore, we do not make a general claim that “no data is ever sent to third-party servers.”
+
+---
+
+# 3. INFORMATION NOT COLLECTED BY THE APPLICATION
+
+T-Downloader does not operate its own backend or user account system for collecting or creating user profiles based on the following information:
+
+* First or last name
+* Email address
+* Telephone number
+* Home or work address
+* User accounts
+* Social media usernames or passwords
+* TikTok account login credentials
+* TikTok passwords
+* TikTok authentication tokens
+* GPS location data
+* Contacts
+* Camera images
+* Microphone recordings
+* SMS messages
+* Calendar information
+* Biometric information
+
+The Application does not provide a user account or social login system.
+
+---
+
+# 4. VIDEO URLS AND CONTENT INFORMATION
+
+Video URLs entered or pasted into the Application may be processed locally on the user's device.
+
+The Developer does not intentionally store video URLs permanently in a Developer-operated database.
+
+However, the Application may send certain video URLs to a third-party service, including **TikWM**, when necessary to resolve the requested media.
+
+This processing is performed for the purpose of resolving the media URL and enabling the requested download.
+
+Users should therefore avoid entering sensitive, confidential, or private information into URLs or content that they do not want to be transmitted to third-party services.
+
+---
+
+# 5. TIKTOK AND OTHER PLATFORM REQUESTS
+
+The Application may send network requests to certain platform endpoints for the purpose of resolving videos or obtaining media links.
+
+Depending on the technical implementation, these may include:
+
+* Endpoints operated by TikTok/ByteDance;
+* Independent third-party services such as TikWM.
+
+Certain TikTok endpoints used by the Application may operate independently of official TikTok Developer API authorization.
+
+The Application does not require users to log in to their TikTok accounts and does not intentionally collect TikTok usernames, passwords, cookies, sessions, or authentication tokens.
+
+---
+
+# 6. THIRD-PARTY SERVICES
+
+Certain third-party services may be used to support the operation, advertising, or functionality of the Application.
+
+Data processing performed by third-party services is subject to the privacy policies and terms of those third parties.
+
+## 6.1. Google AdMob
+
+T-Downloader may use the **Google Mobile Ads SDK / Google AdMob** to display advertisements.
+
+The Application may display:
+
+* Banner advertisements;
+* Interstitial advertisements;
+* Rewarded advertisements.
+
+Depending on Google's advertising technology and applicable settings, AdMob may process information such as:
+
+* Android Advertising ID (GAID);
+* IP address;
+* Device model;
+* Operating system and version;
+* Technical device information;
+* Advertisement impressions and interaction information;
+* Technical information related to advertising performance.
+
+IP addresses and other technical information may be processed for purposes such as network communication, security, fraud prevention, advertising measurement, and approximate location-related services.
+
+For current information about Google's privacy practices, users should review Google's official Privacy Policy.
+
+---
+
+# 7. TIKWM
+
+The Application may use **TikWM**, an independent third-party service, as one of its media-resolution methods.
+
+In certain cases, the Application may send a TikTok video URL entered by the user to TikWM.
+
+The purpose of this transfer is to resolve the requested video and obtain a media download URL.
+
+TikWM may process information such as the requesting IP address, request information, or the submitted URL according to its own systems and policies.
+
+T-Downloader does not control TikWM's data retention or data processing practices.
+
+Users should review TikWM's current privacy policy and terms, where available, directly through its official service pages.
+
+---
+
+# 8. TIKTOK / BYTEDANCE
+
+The Application may communicate with web or mobile endpoints operated by TikTok/ByteDance for purposes such as resolving videos or obtaining media links.
+
+Such requests may involve information such as:
+
+* Video identifiers;
+* Video URLs;
+* Technical request information;
+* Network-related information.
+
+Any processing performed by TikTok/ByteDance is outside the Developer's control and is subject to the applicable policies of those entities.
+
+TikTok Privacy Policy:
+
+https://www.tiktok.com/legal/privacy-policy
+
+T-Downloader is **not** developed, operated, maintained, sponsored, endorsed, or officially affiliated with TikTok, ByteDance Ltd., or their respective systems.
+
+---
+
+# 9. ADVERTISING ID AND ADVERTISING DATA
+
+The free version of the Application may display advertisements.
+
+The Android Advertising ID may be used by Google AdMob for purposes including advertising delivery, advertising measurement, fraud prevention, frequency management, and, where permitted, personalized advertising.
+
+The processing of advertising data depends on Google's systems, applicable laws, regional requirements, and the privacy and advertising settings selected by the user.
+
+Users may manage certain advertising and privacy options through their Android device settings.
+
+---
+
+# 10. PERSONALIZED ADVERTISING AND CONSENT
+
+Options relating to personalized advertising may depend on the user's country or region, applicable data protection laws, and Google's advertising systems.
+
+Where legally required, appropriate consent mechanisms may be provided for advertising and personalized advertising.
+
+Users may manage available advertising privacy preferences through options provided within the Application, Google's systems, or Android device settings, depending on the applicable region and technology.
+
+---
+
+# 11. INFORMATION STORED LOCALLY ON THE DEVICE
+
+Certain Application preferences or operational information may be stored only on the user's device.
+
+This may include:
+
+* Premium status;
+* Temporary premium expiration information;
+* Rewarded advertisement viewing counts;
+* Download counters used for advertising frequency management;
+* Other local Application preferences.
+
+Such information may be stored locally within the Application's data storage on the Android device.
+
+The Developer does not intentionally upload these local preferences or counters to a Developer-operated server.
+
+---
+
+# 12. DOWNLOADED FILES
+
+Media downloaded through T-Downloader may be stored on the user's Android device.
+
+Depending on the device and Application configuration, files may be stored in locations such as:
+
+* Videos: Movies/TikTok Downloads
+* Photos: Pictures/TikTok Downloads
+* Audio files: Music/TikTok Downloads
+
+Downloaded files may be stored in the device's shared media storage using Android MediaStore.
+
+These files are not stored on a Developer-operated server.
+
+When the Application is uninstalled, media files stored in shared device storage may remain on the device.
+
+Users may delete such files through their Android gallery/file management applications or through deletion functionality provided by T-Downloader, where available.
+
+---
+
+# 13. OTHER MEDIA FILES ON THE DEVICE
+
+T-Downloader does not intentionally upload, collect, or analyze the user's existing personal photos or videos in bulk for transmission to Developer-operated servers.
+
+The downloaded-media gallery functionality may access relevant media directories solely for the purpose of displaying media available to the Application.
+
+The Application does not intentionally transmit personal media that was not downloaded through the Application to the Developer.
+
+---
+
+# 14. CLIPBOARD ACCESS
+
+The Application may access the device clipboard when the user explicitly selects a paste action.
+
+The Application does not intend to continuously monitor the clipboard in the background.
+
+Clipboard information may be used to:
+
+* Populate the URL input field;
+* Check whether the pasted content appears to be a supported TikTok URL.
+
+Clipboard content is not intentionally sent to a Developer-operated server or permanently stored by the Developer.
+
+---
+
+# 15. SHARING FUNCTIONALITY
+
+Users may share downloaded media through Android's standard sharing functionality.
+
+When a user initiates a sharing action, the selected file may be transferred to the third-party application chosen by the user.
+
+For example, if a user chooses WhatsApp, Instagram, or another third-party application, the processing of the shared file by that third-party application is governed by that third party's own privacy policy and terms.
+
+T-Downloader is not responsible for how third-party applications process content after the user initiates a sharing action.
+
+---
+
+# 16. APPLICATION PERMISSIONS
+
+The Application may use basic Android permissions required for its functionality.
+
+## INTERNET
+
+Internet access may be used for:
+
+* Resolving supported video URLs;
+* Downloading media;
+* Communicating with third-party services;
+* Loading advertisements.
+
+## ACCESS_NETWORK_STATE
+
+This permission may be used to determine whether the device has an active network connection.
+
+The Application does not intentionally request unnecessary permissions such as:
+
+* Camera;
+* Microphone;
+* Contacts;
+* GPS location;
+* Phone/SMS access.
+
+---
+
+# 17. LOCATION INFORMATION
+
+T-Downloader does not directly use GPS or Android location services.
+
+The Application does not request Android location permission.
+
+However, third-party services such as Google AdMob may process IP addresses and other technical information that can potentially be used to estimate approximate location or provide advertising-related services.
+
+Such processing is governed by the applicable third party's own privacy policies and practices.
+
+---
+
+# 18. ANALYTICS AND USER TRACKING
+
+The Developer does not intentionally use dedicated analytics systems such as:
+
+* Google Analytics;
+* Firebase Analytics;
+* Mixpanel;
+* Amplitude;
+* PostHog;
+* Similar dedicated user behavior analytics platforms.
+
+The Developer does not intentionally create centralized user profiles based on:
+
+* User behavior;
+* Download history;
+* Individual usage patterns;
+* User identities.
+
+However, third-party advertising providers may perform their own advertising measurement, fraud prevention, and analytics activities as part of their services.
+
+---
+
+# 19. ERROR AND CRASH REPORTING
+
+The Application does not use dedicated automatic crash-reporting systems such as:
+
+* Firebase Crashlytics;
+* Sentry;
+* Bugsnag.
+
+Accordingly, the Developer does not intentionally maintain a centralized crash database through these services.
+
+---
+
+# 20. ACCOUNTS AND AUTHENTICATION
+
+T-Downloader does not require users to create an account.
+
+The following login methods are not provided:
+
+* Email registration;
+* Google Sign-In;
+* Apple Sign-In;
+* Facebook Login;
+* TikTok Login.
+
+The Application does not create a user profile or centralized user account.
+
+---
+
+# 21. COOKIES AND SESSION INFORMATION
+
+Because T-Downloader does not provide a user account system, it does not intentionally collect account-related:
+
+* Cookies;
+* JWT tokens;
+* OAuth tokens;
+* Refresh tokens;
+* TikTok authentication tokens.
+
+The Application does not request or intentionally store users' TikTok passwords or account credentials.
+
+Third-party services may independently use cookies, identifiers, or similar technologies according to their own policies.
+
+---
+
+# 22. DATA RETENTION
+
+The Developer does not operate a centralized user database for T-Downloader.
+
+Therefore, the Developer does not intentionally retain centralized:
+
+* User profiles;
+* User account information;
+* Download history;
+* Permanent video URLs;
+* Downloaded media files.
+
+Application preferences and temporary local information may remain on the device until they are deleted by the Application, the user, or Android's application-data management system.
+
+Media files stored in shared device storage may remain after the Application is uninstalled.
+
+Data retention by third-party services is governed by their respective privacy policies and retention practices.
+
+---
+
+# 23. DATA DELETION
+
+Users may delete downloaded media files using the deletion functionality provided by the Application, where available, or through Android's gallery/file management tools.
+
+When the Application is uninstalled, local Application data and preferences may be removed by Android.
+
+However, media files stored in shared media storage may remain on the device after the Application is uninstalled.
+
+Because the Developer does not operate a centralized user account or user database, there is generally no Developer-controlled user account data requiring deletion from a central database.
+
+Information previously transmitted to third-party services may be subject to those third parties' own retention and deletion policies.
+
+Requests concerning data held by third-party providers may need to be directed to the relevant third-party service.
+
+---
+
+# 24. DATA SHARING
+
+T-Downloader does not sell users' personal information.
+
+However, certain information may be transmitted to third-party services when technically necessary to provide Application functionality.
+
+Potential recipients may include:
+
+### Google AdMob
+
+* Advertising ID;
+* IP address;
+* Device and advertising-related technical information.
+
+### TikWM
+
+* Certain video URLs entered by the user;
+* Request and technical information.
+
+### TikTok / ByteDance endpoints
+
+* Video identifiers;
+* Video URLs;
+* Technical request information;
+* Network-related technical information.
+
+The data processing practices of these third-party services are outside the Developer's direct control.
+
+---
+
+# 25. INTERNATIONAL DATA TRANSFERS
+
+Google AdMob, TikWM, and certain platform services may operate infrastructure located outside Türkiye.
+
+As a result, certain technical information or user-provided video URLs may be transmitted to servers located outside Türkiye when the Application communicates with such services.
+
+Such transfers may be subject to the technical architecture of the relevant service providers and applicable data protection laws.
+
+Users should also review the privacy policies of the relevant third-party service providers.
+
+---
+
+# 26. RIGHTS UNDER THE TURKISH KVKK
+
+To the extent applicable, individuals may have rights under Turkish Law No. 6698 on the Protection of Personal Data (“KVKK”).
+
+These rights may include:
+
+* Learning whether personal data is being processed;
+* Requesting information regarding processed personal data;
+* Learning the purpose of processing and whether the data is used in accordance with that purpose;
+* Learning the third parties to whom personal data is transferred;
+* Requesting correction of incomplete or inaccurate personal data;
+* Requesting deletion or destruction of personal data where the legal requirements are satisfied;
+* Objecting to results arising against the individual through analysis of processed data exclusively by automated systems, where applicable;
+* Exercising other rights provided by applicable law.
+
+Requests concerning these rights may be submitted to:
+
+**Email:** [noovalaunch@gmail.com](mailto:noovalaunch@gmail.com)
+
+Requests will be reviewed and answered within the applicable legal framework and within the legally applicable periods.
+
+---
+
+# 27. GDPR AND EUROPEAN USERS
+
+Where applicable, T-Downloader may be subject to data protection laws applicable in the European Economic Area (EEA), the United Kingdom, or other jurisdictions.
+
+The processing of personal data may therefore be subject to applicable data protection requirements.
+
+In particular, advertising-related processing may be subject to Google's consent mechanisms and applicable regional requirements.
+
+Users may contact the Developer regarding privacy or personal-data matters at:
+
+**[noovalaunch@gmail.com](mailto:noovalaunch@gmail.com)**
+
+Third-party advertising providers' data processing practices remain subject to their own privacy policies and legal obligations.
+
+---
+
+# 28. CHILDREN'S PRIVACY
+
+T-Downloader is not specifically designed or marketed for children.
+
+The Application is generally intended for users aged **13 and older**, subject to applicable laws and platform requirements.
+
+The Developer does not intentionally seek to collect personalized information from children.
+
+If a parent or legal guardian believes that a child has provided personal information through the Application, they may contact us at:
+
+**[noovalaunch@gmail.com](mailto:noovalaunch@gmail.com)**
+
+Upon receiving such a request, we will review the matter and take appropriate action where required by applicable law.
+
+---
+
+# 29. COPYRIGHT AND CONTENT USE
+
+T-Downloader does not own the content available on third-party platforms.
+
+Videos, photographs, audio, music, images, trademarks, and other content may be protected by copyright, intellectual property, privacy, publicity, or other rights belonging to their respective owners.
+
+The technical ability to download content does not grant the user ownership or legal rights to that content.
+
+Users should download and use only content:
+
+* They own;
+* They have permission or authorization to use;
+* They are legally permitted to download and use.
+
+Users are solely responsible for ensuring that their downloading, reproduction, distribution, commercial use, publication, or sharing of downloaded content does not violate applicable laws or third-party rights.
+
+T-Downloader is not designed or intended to encourage copyright infringement or unlawful use of third-party content.
+
+---
+
+# 30. NO OFFICIAL AFFILIATION WITH TIKTOK
+
+T-Downloader:
+
+* Is not an official TikTok application;
+* Is not developed by ByteDance Ltd.;
+* Is not endorsed by TikTok or ByteDance;
+* Is not sponsored by TikTok or ByteDance;
+* Is not supported by TikTok or ByteDance;
+* Has no official partnership with TikTok or ByteDance.
+
+The name “TikTok” and related trademarks belong to their respective owners.
+
+Nothing in the Application or this Privacy Policy is intended to imply an official relationship, endorsement, sponsorship, or partnership with TikTok or ByteDance.
+
+---
+
+# 31. USER-INITIATED OPERATIONS
+
+Download operations are intended to be initiated explicitly by the user.
+
+The Application does not intentionally download third-party content automatically in the background without a user-initiated action.
+
+Users determine which URLs or content are submitted and which media they choose to download to their device.
+
+---
+
+# 32. SECURITY
+
+Reasonable technical measures are taken to protect information against unauthorized access, loss, misuse, or disclosure to the extent reasonably practicable.
+
+Because the Developer does not operate a centralized user database, the Application does not maintain centralized user accounts or centralized download histories.
+
+However, no method of transmission over the Internet or electronic storage can be guaranteed to be completely secure.
+
+The security and data-processing practices of third-party services are the responsibility of those respective service providers.
+
+---
+
+# 33. THIRD-PARTY SERVICE RESPONSIBILITY
+
+Third-party services used by the Application may have their own practices regarding:
+
+* Data processing;
+* Data retention;
+* Server security;
+* IP logging;
+* Cookies;
+* Advertising technologies;
+* Content processing;
+* Other technical information.
+
+Such activities are governed by the respective third-party providers' privacy policies and terms.
+
+The Developer does not control or guarantee the privacy, security, retention, or processing practices of third-party providers.
+
+---
+
+# 34. SUPPORT EMAIL
+
+Users may contact the Developer through the Application's support email functionality.
+
+The support function may open the user's default email application.
+
+Depending on the implementation, the email generated by the Application may automatically include technical information such as:
+
+* Application version;
+* Device model;
+* Android version.
+
+Such information is intended to help diagnose and resolve technical problems.
+
+If users voluntarily include additional personal information in a support email, that information may be processed solely for the purpose of reviewing and responding to the support request, subject to applicable law.
+
+---
+
+# 35. CHANGES TO THIS PRIVACY POLICY
+
+This Privacy Policy may be updated from time to time due to changes in:
+
+* Application functionality;
+* Third-party services;
+* Applicable laws and regulations;
+* Data-processing practices;
+* Technical architecture.
+
+If material changes are made, the updated Privacy Policy will be published through the official Privacy Policy page or other appropriate communication channel.
+
+The **“Last Updated”** date at the top of this Privacy Policy will also be updated accordingly.
+
+---
+
+# 36. CONTACT
+
+If you have questions, concerns, requests, or complaints regarding this Privacy Policy, personal data, or the data-processing practices of T-Downloader, you may contact us at:
+
+**Developer:** Muhammed Ceylan
+**Email:** [noovalaunch@gmail.com](mailto:noovalaunch@gmail.com)
+**Application:** T-Downloader
+**Last Updated:** August 12, 2026
+
+
+
 # T-DOWNLOADER GİZLİLİK POLİTİKASI
 
 **Son Güncelleme Tarihi:** 12 Ağustos 2026
